@@ -8,20 +8,22 @@ To report a counterexample, related work, or a reproduction problem, open an iss
 
 ---
 
-## Our Verification Standard
+## Verification
 
-Every paper released under **`zero-sorry`** carries an explicit, fail-closed verification boundary up front:
+Each paper states how every result was checked:
 
-1. **Exact Claim-to-Artifact Separation:** Every theorem is classified explicitly as **Machine-Checked (Lean 4, standard axioms only, `0 sorry`, fresh `leanchecker` replay)**, **Dual-Verified Computational (independent C++17 / Python or exact rational $\mathbb{Q}$-arithmetic)**, **Written Analytic**, or **Open Problem**.
-2. **Zero Silent Gaps:** Conditional helpers and unformalized analytic steps are labeled explicitly alongside what *is* formalized.
-3. **One-Command Independent Reproduction:** Every repository ships self-contained verification scripts, pinned `SHA256SUMS`, `CITATION.cff`, and honest AI-assistance & attribution disclosures.
+- **Machine-checked:** formalized in Lean 4 (standard axioms only, no `sorry`) and replayed with `leanchecker`.
+- **Computational:** finite cases checked by independent implementations (for example C++17 and Python) or exact rational arithmetic.
+- **Written proof:** conventional mathematical argument, with conditional steps and open problems labeled alongside the results.
+
+Each repository includes verification scripts, `SHA256SUMS`, `CITATION.cff`, and an AI-assistance disclosure.
 
 ## Released Papers
 
-| Paper | Verification Tier | Main Result | Links |
+| Paper | Verification | Main Result | Links |
 |---|---|---|---|
-| [**Convex-Hull Dual Frame for Laplacian Eigenvalue Sums**](https://github.com/zero-sorry/directed-grone-merris) | `LEAN 4 · 0 SORRY + DUAL VERIFIED` | One-line Grone-Merris-Bai, three-line Brouwer's Laplacian inequality without split graphs, and weighted, signed, directed extensions for all n and k via a convex-hull dual frame; 0-sorry Lean 4 core + exact C++17/Python suite. | [Paper](https://github.com/zero-sorry/directed-grone-merris/blob/main/PAPER.md) · [Verify](https://github.com/zero-sorry/directed-grone-merris/blob/main/README.md) |
-| [**Mixed-Width Minimally Unsatisfiable Formulas (Three Switches)**](https://github.com/zero-sorry/three-switches) | `LEAN 4 · 0 SORRY + DUAL VERIFIED` | First-crossing thresholds (k* = 10), fixed-budget slope 2 & stabilization, and dense interpolation; core bounds/constructions in Lean 4 v4.37.0 (510 decls, 0 sorry), k=7..9 dual C++/Python + independent SAT, arXiv-ready LaTeX source. | [Paper](https://github.com/zero-sorry/three-switches/blob/main/PAPER.md) · [Verify](https://github.com/zero-sorry/three-switches/blob/main/README.md) |
+| [**Convex-Hull Dual Frame for Laplacian Eigenvalue Sums**](https://github.com/zero-sorry/directed-grone-merris) | `LEAN 4 · 0 SORRY + DUAL VERIFIED` | One-line Grone-Merris-Bai, three-line Brouwer's Laplacian inequality without split graphs, and weighted, signed, directed extensions for all n and k via a convex-hull dual frame; 0-sorry Lean 4 core + exact C++17/Python suite. | [PDF](https://github.com/zero-sorry/directed-grone-merris/blob/main/paper.pdf) · [Paper](https://github.com/zero-sorry/directed-grone-merris/blob/main/PAPER.md) · [DOI](https://doi.org/10.5281/zenodo.25376963) · [Repo](https://github.com/zero-sorry/directed-grone-merris) |
+| [**Mixed-Width Minimally Unsatisfiable Formulas (Three Switches)**](https://github.com/zero-sorry/three-switches) | `LEAN 4 · 0 SORRY + DUAL VERIFIED` | First-crossing thresholds (k* = 10), fixed-budget slope 2 & stabilization, and dense interpolation; core bounds/constructions in Lean 4 v4.37.0 (510 decls, 0 sorry), k=7..9 dual C++/Python + independent SAT, arXiv-ready LaTeX source. | [PDF](https://github.com/zero-sorry/three-switches/blob/main/paper.pdf) · [Paper](https://github.com/zero-sorry/three-switches/blob/main/PAPER.md) · [DOI](https://doi.org/10.5281/zenodo.25362834) · [Repo](https://github.com/zero-sorry/three-switches) |
 
 ---
 
