@@ -20,7 +20,8 @@ Every paper released under **`zero-sorry`** carries an explicit, fail-closed ver
 
 | Paper | Verification Tier | Main Result | Links |
 |---|---|---|---|
-| [**Mixed-Width Minimally Unsatisfiable Formulas (Three Switches)**](https://github.com/zero-sorry/three-switches) | `LEAN 4 · 0 SORRY + DUAL VERIFIED` | Three-regime width trichotomy (k* = 10), fixed-budget slope 2 and stabilization, and dense interpolation; core bounds/constructions in Lean 4 (0 sorry), k = 7..9 dual-verified in C++17/Python, asymptotics written. | [Paper](https://github.com/zero-sorry/three-switches/blob/main/PAPER.md) · [Verify](https://github.com/zero-sorry/three-switches/blob/main/README.md) |
+| [**Convex-Hull Dual Frame for Laplacian Eigenvalue Sums**](https://github.com/zero-sorry/directed-grone-merris) | `LEAN 4 · 0 SORRY + DUAL VERIFIED` | One-line Grone-Merris-Bai, three-line Brouwer's Laplacian inequality without split graphs, and weighted, signed, directed extensions for all n and k via a convex-hull dual frame; 0-sorry Lean 4 core + exact C++17/Python suite. | [Paper](https://github.com/zero-sorry/directed-grone-merris/blob/main/PAPER.md) · [Verify](https://github.com/zero-sorry/directed-grone-merris/blob/main/README.md) |
+| [**Mixed-Width Minimally Unsatisfiable Formulas (Three Switches)**](https://github.com/zero-sorry/three-switches) | `LEAN 4 · 0 SORRY + DUAL VERIFIED` | First-crossing thresholds (k* = 10), fixed-budget slope 2 & stabilization, and dense interpolation; core bounds/constructions in Lean 4 v4.37.0 (510 decls, 0 sorry), k=7..9 dual C++/Python + independent SAT, arXiv-ready LaTeX source. | [Paper](https://github.com/zero-sorry/three-switches/blob/main/PAPER.md) · [Verify](https://github.com/zero-sorry/three-switches/blob/main/README.md) |
 
 ---
 
